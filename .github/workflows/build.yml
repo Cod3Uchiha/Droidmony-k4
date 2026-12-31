@@ -1,4 +1,4 @@
-# Every change is built from its sources and tested. The APK can be tried, but its key is made for that one build: it is no update for a release
+# Every change is built from its sources and tested. Linux 4.14 compatibility branch build. The APK can be tried, but its key is made for that one build: it is no update for a release
 name: Build
 on:
   push:
